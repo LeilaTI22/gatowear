@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.wear.widget.BoxInsetLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/pink"
+    tools:context=".presentation.MainActivity"
+    tools:deviceIds="wear">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="4dp">
+
+        <TextView
+            android:id="@+id/playerTurnTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Turno de X"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp" />
+
+        <GridLayout
+            android:id="@+id/gameBoard"
+            android:layout_width="150dp"
+            android:layout_height="140dp"
+            android:rowCount="3"
+            android:columnCount="3"
+            android:layout_gravity="center">
+
+            <!-- 9 botones -->
+            <Button android:id="@+id/btn00" style="@style/TicTacToeButton" android:tag="00"/>
+            <Button android:id="@+id/btn01" style="@style/TicTacToeButton" android:tag="01"/>
+            <Button android:id="@+id/btn02" style="@style/TicTacToeButton" android:tag="02"/>
+            <Button android:id="@+id/btn10" style="@style/TicTacToeButton" android:tag="10"/>
+            <Button android:id="@+id/btn11" style="@style/TicTacToeButton" android:tag="11"/>
+            <Button android:id="@+id/btn12" style="@style/TicTacToeButton" android:tag="12"/>
+            <Button android:id="@+id/btn20" style="@style/TicTacToeButton" android:tag="20"/>
+            <Button android:id="@+id/btn21" style="@style/TicTacToeButton" android:tag="21"/>
+            <Button android:id="@+id/btn22" style="@style/TicTacToeButton" android:tag="22"/>
+        </GridLayout>
+
+        <Button
+            android:id="@+id/resetButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@android:color/holo_blue_light"
+            android:text="Reiniciar"
+            android:textColor="@android:color/white" />
+    </LinearLayout>
+</androidx.wear.widget.BoxInsetLayout>
